@@ -101,4 +101,141 @@
 # fruit = "Äpple"
 # print(fruit[1:-1])
 
-# Comparison Operator
+# Conditional Statements
+# temperature = float(input("temp: "))
+# if temperature > 30:
+#     print("It's warm")
+#     print("Drink water")
+# elif temperature > 20:
+#     print("It's nice")
+# else:
+#     print("It's cold")
+# print("Done")
+
+# age = int(input("age: "))
+# message = "Eligible" if age >= 18 else "Not eligible"
+# print(message)
+
+# and
+# or
+# not
+
+# high_income = float(input("income: "))
+# good_credit = input("good credit(yes/no): ").strip().lower() == "yes"
+# student = input("student(yes/no): ").strip().lower() == "yes"
+
+# if high_income >= 1000 and good_credit and not student:
+#     print("Eligible")
+# else:
+#     print("Not eligible")
+
+# Chaining comparison operators
+# age should be between 18 and 65
+# age = 22
+# if 18 <= age < 65:
+#     print("Eligible")
+
+# Loop
+# range(value) to repeat based on the value inside
+# attempts = int(input("How many attempts?: "))
+# successful = False
+# for number in range(attempts):
+#     print("Attempt")
+#     if number == 2:
+#         successful = True
+#     if successful:
+#         print("Successful")
+#         break
+# else:
+#     print("Attempted 3 times and failed")
+
+# Nested Loop
+# x_attempts = int(input("How many attempts for x?: "))
+# y_attempts = int(input("How many attempts for y?: "))
+# for x in range(x_attempts):
+#     for y in range(y_attempts):
+#         print(f"({x}, {y})")
+
+# print(type(5))
+# Complex type range (Object)
+# print(type(range(5)))
+# Iterable
+# for x in "Python":
+#     print(x)
+# for x in [1, 2, 3, 4]:
+#     print(x)
+
+# While Loop
+# number = int(input("num: "))
+# while number > 0:
+#     print(number)
+#     number //= 2
+
+# command = ""
+# while command.lower() != "quit":
+#     command = input(">")
+#     print("ECHO", command)
+
+# while True:
+#     command = input(">")
+#     print("ECHO", command)
+#     if command.lower() == "quit":
+#         break
+
+# even_count = 0
+# for num in range(1, 10):
+#     if num % 2 == 0:
+#         even_count += 1
+#         print(num)
+
+# print(f"We have {even_count} even numbers")
+
+# functions
+# def short for define
+# Parameter is the input that you define for your function
+# first_name = input("First Name: ")
+# last_name = input("Last Name: ")
+
+
+# def greet(first_name, last_name):
+#     print(f"Hi {first_name} {last_name}")
+#     print("Welcome aboard")
+
+
+# argument is the actual value for a given parameter
+# greet(first_name, last_name)
+
+def greet(name):
+    print(f"Hi {name}")
+
+
+# 1 - Perform a task
+# 2 - Return a value
+# name = input("Name: ")
+
+
+# def get_greeting(name):
+#     return f"Hi {name}"
+
+
+# message = get_greeting(name)
+# with open("content.txt", "w") as file:
+#     file.write(message)
+
+# print("Message saved to content.txt")
+
+# def increment(number, by=1):
+#     return number + by
+
+
+# print(increment(2))
+
+def multiply(*numbers):
+    # return x * y
+    total = 1
+    for number in numbers:
+        total *= number
+    return total
+
+
+print(multiply(2, 3, 4, 5))
